@@ -1,4 +1,4 @@
-## Voor de volgende keer
+## Sprint review
 * Meer design
    * Auteur meer uitlichten
    * Slogan
