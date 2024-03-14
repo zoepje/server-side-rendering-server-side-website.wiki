@@ -8,4 +8,4 @@
 *  🛠️ [Bouwen](https://github.com/zoepje/server-side-rendering-server-side-website/wiki/3.-Bouwen#-iteratie-1)
 *  ⚙️ [Integreren](https://github.com/zoepje/server-side-rendering-server-side-website/wiki/4.-Integreren#-iteratie-1)
 
-# ⏪ [Reflectie]()
+# ⏪ [Reflectie](https://github.com/zoepje/server-side-rendering-server-side-website/wiki/Reflectie)
