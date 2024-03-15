@@ -7,6 +7,7 @@
 * ✍ [Ontwerpen](https://github.com/zoepje/server-side-rendering-server-side-website/wiki/2.-Ontwerpen#-iteratie-1)
 *  🛠️ [Bouwen](https://github.com/zoepje/server-side-rendering-server-side-website/wiki/3.-Bouwen#-iteratie-1)
 *  ⚙️ [Integreren](https://github.com/zoepje/server-side-rendering-server-side-website/wiki/4.-Integreren#-iteratie-1)
+* 📊 [Testen](https://github.com/zoepje/server-side-rendering-server-side-website/wiki/5.-Testen#-iteratie-1)
 
 # ⏪ [Reflectie](https://github.com/zoepje/server-side-rendering-server-side-website/wiki/Reflectie)
 * [Sprint review](https://github.com/zoepje/server-side-rendering-server-side-website/wiki/Reflectie#sprint-review)
